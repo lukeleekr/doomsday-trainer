@@ -1,0 +1,2 @@
+# doomsday-trainer
+Calendar memorizing
